@@ -1,43 +1,86 @@
-# FinanceForecaster – Task 1
-## Pull Stock Data and Explore Trends
+# FinanceForecaster: Algorithmic Market & Crypto Trend Engine
 
-### Project Overview
-This project analyses historical stock market data using Python. It downloads two years of historical stock prices for Apple (AAPL), Microsoft (MSFT), and Tesla (TSLA) using Yahoo Finance.
+A Python-based stock market analysis project developed as part of my Data Science Internship at SkillMe.
 
-### Technologies Used
+The project uses historical stock market data to explore price trends, calculate volatility, engineer technical indicators and identify potential bullish and bearish market signals.
+
+## Project Progress
+
+### Week 1 – Pull Stock Data and Explore Trends
+- Downloaded two years of historical stock data using Yahoo Finance (`yfinance`).
+- Analysed Apple (AAPL), Microsoft (MSFT) and Tesla (TSLA).
+- Calculated daily percentage returns.
+- Visualised closing prices and moving averages.
+- Compared daily volatility across all three stocks.
+
+### Week 2 – Data Cleaning and Feature Engineering
+- Checked missing values and duplicate trading dates.
+- Cleaned historical stock price data.
+- Created an `add_features(df)` function.
+- Engineered the following features:
+  - `return_1d`: Daily percentage return.
+  - `ma_20`: 20-day moving average.
+  - `ma_50`: 50-day moving average.
+  - `lag_1`: Previous trading day's closing price.
+- Implemented moving-average crossover signals:
+  - `1`: Bullish crossover.
+  - `-1`: Bearish crossover.
+  - `0`: No crossover.
+- Counted bullish and bearish signals for each stock.
+- Visualised crossover signals using Matplotlib.
+- Exported engineered stock data into individual CSV files.
+
+## Technologies Used
+
 - Python
 - Pandas
 - NumPy
 - Matplotlib
 - yfinance
 - Google Colab
+- Jupyter Notebook
 
-### Features
-1. Historical stock data collection.
-2. Stock closing-price comparison.
-3. Daily percentage return calculation.
-4. Daily returns histogram.
-5. 20-day and 50-day moving averages.
-6. Historical volatility comparison.
+## Project Structure
 
-### Installation
+```text
+FinanceForecaster/
+│
+├── FinanceForecaster_Task1.ipynb
+│
+├── data/
+│   ├── AAPL_features.csv
+│   ├── MSFT_features.csv
+│   └── TSLA_features.csv
+│
+└── README.md
+```
 
-Install the required libraries:
+## How to Run
+
+1. Clone this repository:
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+2. Install the required libraries:
 
 ```bash
 pip install yfinance pandas numpy matplotlib
 ```
 
-### How to Run
-1. Open the notebook in Google Colab or Jupyter Notebook.
-2. Install the required libraries.
-3. Run all cells from top to bottom.
-4. View the generated charts and volatility comparison.
+3. Open the Jupyter Notebook or upload it to Google Colab.
 
-### Disclaimer
-This project is strictly for educational purposes. It does not provide financial or investment advice. Historical performance does not guarantee future results.
+4. Run all cells sequentially to download stock data, perform analysis and generate engineered features.
 
-### Internship
-SkillMe – Data Science Internship  
-Project: FinanceForecaster: Algorithmic Market & Crypto Trend Engine  
-Task 1: Pull Stock Data and Explore Trends
+## Disclaimer
+
+This project is developed strictly for educational and analytical purposes. It does not constitute financial or investment advice. Historical stock performance and technical indicators do not guarantee future market results.
+
+## Internship
+
+**Program:** SkillMe Data Science Internship
+
+**Project:** FinanceForecaster: Algorithmic Market & Crypto Trend Engine
+
+**Developer:** Mohd. Nomaan Khan
