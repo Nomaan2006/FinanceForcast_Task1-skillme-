@@ -1,5 +1,3 @@
-# FinanceForcast_Task1-skillme-
-
 # FinanceForecaster – Task 1
 ## Pull Stock Data and Explore Trends
 
